@@ -90,6 +90,7 @@ and
 - Honeypot support: NHI field awareness and handling.
 - DOI email restriction: Only show emails containing `{doi_link}` token.
 - Audit trail (future): Optional contact field audit log (leads.emailverifications_audit) for verification events.
+- Persist content of checkbox field at time of consent
 
 
 ## Sponsoring & Commercial Support
@@ -108,6 +109,6 @@ Please raise any issues in GitHub.
 For all other things, please email mautic-plugins@Leuchtfeuer.com
 
 ## License
-“This plugin is licensed under the MIT License. See the `LICENSE` file for more details.”
+This plugin is licensed under the GPL v3 License.
 
 
